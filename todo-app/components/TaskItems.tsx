@@ -6,8 +6,8 @@ import { Check, Trash2 } from "lucide-react";
 
 type TaskItemProps = {
   task: Task;
-  onToggle: (id: number) => void;
-  onDelete: (id: number) => void;
+  onToggle: (id: string) => void;
+  onDelete: (id: string) => void;
 };
 
 export default function TaskItems({

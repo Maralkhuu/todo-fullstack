@@ -1,9 +1,7 @@
-
 "use client";
 
 import type { TaskFilter } from "@/types";
-import type {Task} from "@/types"
-
+import type { Task } from "@/types";
 
 type TaskFiltersProps = {
   activeFilter: TaskFilter;
@@ -14,7 +12,7 @@ type TaskFiltersProps = {
 export default function TaskFilters({
   activeFilter,
   onFilterChange,
-  tasks
+  tasks,
 }: TaskFiltersProps) {
   const filters: TaskFilter[] = ["All", "Active", "Completed"];
 

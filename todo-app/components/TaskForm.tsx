@@ -6,7 +6,7 @@ import type { ChangeEvent, FormEvent } from "react";
 import { Plus, CornerDownLeft } from "lucide-react";
 
 type TaskFormProps = {
-  onAddTask: (title: string) => void;
+  onAddTask: (title: string) => Promise<void>;
 };
 
 export default function TaskForm({ onAddTask }: TaskFormProps) {
